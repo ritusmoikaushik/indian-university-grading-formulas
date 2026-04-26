@@ -1,0 +1,802 @@
+{
+  "name": "Indian University Grading Formulas",
+  "version": "1.0.0",
+  "last_updated": "2026-04-26",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": {
+    "required": true,
+    "text": "Data from Indian University Grading Formulas, sourced via GradeKar (https://gradekar.com).",
+    "link": "https://gradekar.com"
+  },
+  "repository": "https://github.com/ritusmoikaushik/indian-university-grading-formulas",
+  "maintainer": "Ritusmoi Kaushik",
+  "count": 15,
+  "universities": {
+    "vtu": {
+      "name": "Visvesvaraya Technological University",
+      "short": "VTU",
+      "state": "Karnataka",
+      "formula": "Percentage = (CGPA - 0.75) × 10",
+      "formula_type": "linear",
+      "a": 10,
+      "b": 7.5,
+      "cgpa_scale": 10,
+      "source": "VTU Official Website (vtu.ac.in/en/cgpa-standard-formula/)",
+      "source_note": "Applies to 2015, 2017, 2018, 2021, 2022 schemes.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "80-89",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "70-79",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "60-69",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "55-59",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "50-54",
+          "points": 5
+        },
+        {
+          "grade": "P",
+          "range": "40-49",
+          "points": 4
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "anna-university": {
+      "name": "Anna University",
+      "short": "Anna University",
+      "state": "Tamil Nadu",
+      "formula": "Percentage = CGPA × 10",
+      "formula_type": "multiply",
+      "a": 10,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "Anna University ACOE (acoe.annauniv.edu)",
+      "source_note": "Applies to R2015, R2018, R2019, R2021 regulations. CGPA >= 8.5 without arrears = Distinction.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "91-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "81-90",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "71-80",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "61-70",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "56-60",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "50-55",
+          "points": 5
+        },
+        {
+          "grade": "U",
+          "range": "0-49",
+          "points": 0
+        }
+      ]
+    },
+    "aktu": {
+      "name": "Dr. A.P.J. Abdul Kalam Technical University",
+      "short": "AKTU",
+      "state": "Uttar Pradesh",
+      "formula": "Percentage = (CGPA - 0.75) × 10",
+      "formula_type": "linear",
+      "a": 10,
+      "b": 7.5,
+      "cgpa_scale": 10,
+      "source": "AKTU Academic Ordinance (aktu.ac.in)",
+      "source_note": "Formerly UPTU/GBTU. Applies across B.Tech, B.Arch, B.Pharm, MBA, MCA.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "A+",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "A",
+          "range": "80-89",
+          "points": 9
+        },
+        {
+          "grade": "B+",
+          "range": "70-79",
+          "points": 8
+        },
+        {
+          "grade": "B",
+          "range": "60-69",
+          "points": 7
+        },
+        {
+          "grade": "C",
+          "range": "50-59",
+          "points": 6
+        },
+        {
+          "grade": "D",
+          "range": "40-49",
+          "points": 5
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "mumbai-university": {
+      "name": "University of Mumbai",
+      "short": "Mumbai University",
+      "state": "Maharashtra",
+      "formula": "Percentage = (CGPA × 7.1) + 11",
+      "formula_type": "linear",
+      "a": 7.1,
+      "b": -11,
+      "cgpa_scale": 10,
+      "source": "Mumbai University Circular No. G4/of/2018 dated 04.09.2018",
+      "source_note": "Non-engineering general formula. Engineering may use different coefficients (7.4 × CGPA + 12 for CGPA >= 7). Verify with your department.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "80-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "70-79",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "60-69",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "55-59",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "50-54",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "45-49",
+          "points": 5
+        },
+        {
+          "grade": "P",
+          "range": "40-44",
+          "points": 4
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "sppu": {
+      "name": "Savitribai Phule Pune University",
+      "short": "SPPU",
+      "state": "Maharashtra",
+      "formula": "Percentage = (CGPA - 0.75) × 10",
+      "formula_type": "linear",
+      "a": 10,
+      "b": 7.5,
+      "cgpa_scale": 10,
+      "source": "SPPU Circular No. 332/2020 (sppudocs.unipune.ac.in)",
+      "source_note": "Applies to FE 2019 pattern and later regulations.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "80-89",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "70-79",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "60-69",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "55-59",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "50-54",
+          "points": 5
+        },
+        {
+          "grade": "D",
+          "range": "45-49",
+          "points": 4
+        },
+        {
+          "grade": "F",
+          "range": "0-44",
+          "points": 0
+        }
+      ]
+    },
+    "jntuh": {
+      "name": "Jawaharlal Nehru Technological University Hyderabad",
+      "short": "JNTUH",
+      "state": "Telangana",
+      "formula": "Percentage = (CGPA - 0.5) × 10",
+      "formula_type": "linear",
+      "a": 10,
+      "b": 5,
+      "cgpa_scale": 10,
+      "source": "JNTUH B.Tech Academic Regulations R16/R18/R22, Clause 11.2",
+      "source_note": "Applies to R16, R18, R20, R22 regulations. Minimum grade point 5 (C grade) to pass.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "80-89",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "70-79",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "60-69",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "50-59",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "40-49",
+          "points": 5
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "gtu": {
+      "name": "Gujarat Technological University",
+      "short": "GTU",
+      "state": "Gujarat",
+      "formula": "Percentage = (CGPA - 0.5) × 10",
+      "formula_type": "linear",
+      "a": 10,
+      "b": 5,
+      "cgpa_scale": 10,
+      "source": "GTU Circular GTU/Academic/2013/4903 dated 31-05-2013",
+      "source_note": "GTU uses SPI/CPI terminology instead of SGPA/CGPA. Same conversion applies.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "AA",
+          "range": "85-100",
+          "points": 10
+        },
+        {
+          "grade": "AB",
+          "range": "75-84",
+          "points": 9
+        },
+        {
+          "grade": "BB",
+          "range": "65-74",
+          "points": 8
+        },
+        {
+          "grade": "BC",
+          "range": "55-64",
+          "points": 7
+        },
+        {
+          "grade": "CC",
+          "range": "45-54",
+          "points": 6
+        },
+        {
+          "grade": "CD",
+          "range": "40-44",
+          "points": 5
+        },
+        {
+          "grade": "DD",
+          "range": "35-39",
+          "points": 4
+        },
+        {
+          "grade": "FF",
+          "range": "0-34",
+          "points": 0
+        }
+      ]
+    },
+    "rgpv": {
+      "name": "Rajiv Gandhi Proudyogiki Vishwavidyalaya",
+      "short": "RGPV",
+      "state": "Madhya Pradesh",
+      "formula": "Percentage = CGPA × 10",
+      "formula_type": "multiply",
+      "a": 10,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "RGPV Academic Regulations (rgpv.ac.in)",
+      "source_note": "Minimum CGPA 5.0 required for degree award.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "91-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "81-90",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "71-80",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "61-70",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "51-60",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "45-50",
+          "points": 5
+        },
+        {
+          "grade": "F",
+          "range": "0-44",
+          "points": 0
+        }
+      ]
+    },
+    "du": {
+      "name": "University of Delhi",
+      "short": "Delhi University",
+      "state": "Delhi",
+      "formula": "Percentage = CGPA × 9.5",
+      "formula_type": "multiply",
+      "a": 9.5,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "Delhi University Letter No. E.C. 20-21.07.2019 dated 18.10.2019",
+      "source_note": "CBCS pattern. CGPA 10.0 = 95%, not 100%.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "80-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "70-79",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "60-69",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "55-59",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "50-54",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "45-49",
+          "points": 5
+        },
+        {
+          "grade": "D",
+          "range": "40-44",
+          "points": 4
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "calcutta-university": {
+      "name": "University of Calcutta",
+      "short": "Calcutta University",
+      "state": "West Bengal",
+      "formula": "Percentage = CGPA × 10",
+      "formula_type": "multiply",
+      "a": 10,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "Calcutta University CBCS Regulations 2015",
+      "source_note": "CGPA calculated to 3 decimal places.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "80-89",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "70-79",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "60-69",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "50-59",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "40-49",
+          "points": 5
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "amity-university": {
+      "name": "Amity University",
+      "short": "Amity",
+      "state": "Uttar Pradesh",
+      "formula": "Percentage = CGPA × 10",
+      "formula_type": "multiply",
+      "a": 10,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "Amity University Letter No. AUE/COE/UG/2023-24/015 dated 12.07.2023",
+      "source_note": "Confirmed by Controller of Examinations.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "85-89",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "80-84",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "70-79",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "60-69",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "50-59",
+          "points": 5
+        },
+        {
+          "grade": "D",
+          "range": "40-49",
+          "points": 4
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "srm-university": {
+      "name": "SRM Institute of Science and Technology",
+      "short": "SRM",
+      "state": "Tamil Nadu",
+      "formula": "Percentage = CGPA × 10",
+      "formula_type": "multiply",
+      "a": 10,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "SRMIST Academic Regulations 2021, Clause R 8.7",
+      "source_note": "Applies to all SRM campuses.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "91-100",
+          "points": 10
+        },
+        {
+          "grade": "A+",
+          "range": "81-90",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "71-80",
+          "points": 8
+        },
+        {
+          "grade": "B+",
+          "range": "61-70",
+          "points": 7
+        },
+        {
+          "grade": "B",
+          "range": "56-60",
+          "points": 6
+        },
+        {
+          "grade": "C",
+          "range": "50-55",
+          "points": 5.5
+        },
+        {
+          "grade": "F",
+          "range": "0-49",
+          "points": 0
+        }
+      ]
+    },
+    "vit": {
+      "name": "Vellore Institute of Technology",
+      "short": "VIT",
+      "state": "Tamil Nadu",
+      "formula": "Percentage = CGPA × 10",
+      "formula_type": "multiply",
+      "a": 10,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "VIT Official Document (vit.ac.in/files/CGPA-Conversion.pdf)",
+      "source_note": "Applies to all VIT campuses (Vellore, Chennai, Bhopal, Amaravati).",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "S",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "A",
+          "range": "80-89",
+          "points": 9
+        },
+        {
+          "grade": "B",
+          "range": "70-79",
+          "points": 8
+        },
+        {
+          "grade": "C",
+          "range": "60-69",
+          "points": 7
+        },
+        {
+          "grade": "D",
+          "range": "50-59",
+          "points": 6
+        },
+        {
+          "grade": "E",
+          "range": "40-49",
+          "points": 5
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    },
+    "cbse": {
+      "name": "Central Board of Secondary Education",
+      "short": "CBSE",
+      "state": "National",
+      "formula": "Percentage = CGPA × 9.5",
+      "formula_type": "multiply",
+      "a": 9.5,
+      "b": 0,
+      "cgpa_scale": 10,
+      "source": "CBSE Circular No. 24/2010",
+      "source_note": "Applicable for Class 10 results only. CBSE discontinued CGPA for Class 10 from 2017 but older results still use this. Class 12 does NOT use CGPA.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "A1",
+          "range": "91-100",
+          "points": 10
+        },
+        {
+          "grade": "A2",
+          "range": "81-90",
+          "points": 9
+        },
+        {
+          "grade": "B1",
+          "range": "71-80",
+          "points": 8
+        },
+        {
+          "grade": "B2",
+          "range": "61-70",
+          "points": 7
+        },
+        {
+          "grade": "C1",
+          "range": "51-60",
+          "points": 6
+        },
+        {
+          "grade": "C2",
+          "range": "41-50",
+          "points": 5
+        },
+        {
+          "grade": "D",
+          "range": "33-40",
+          "points": 4
+        },
+        {
+          "grade": "E",
+          "range": "0-32",
+          "points": 0
+        }
+      ]
+    },
+    "makaut": {
+      "name": "Maulana Abul Kalam Azad University of Technology",
+      "short": "MAKAUT",
+      "state": "West Bengal",
+      "formula": "Percentage = (CGPA - 0.75) × 10",
+      "formula_type": "linear",
+      "a": 10,
+      "b": 7.5,
+      "cgpa_scale": 10,
+      "source": "MAKAUT Letter No. COE/MAKAUT,WB/2021-22/0357 dated 02.12.2021",
+      "source_note": "Formerly WBUT. Note: 'E' grade = Excellent (9 points), not fail.",
+      "verified": true,
+      "grades": [
+        {
+          "grade": "O",
+          "range": "90-100",
+          "points": 10
+        },
+        {
+          "grade": "E",
+          "range": "80-89",
+          "points": 9
+        },
+        {
+          "grade": "A",
+          "range": "70-79",
+          "points": 8
+        },
+        {
+          "grade": "B",
+          "range": "60-69",
+          "points": 7
+        },
+        {
+          "grade": "C",
+          "range": "50-59",
+          "points": 6
+        },
+        {
+          "grade": "D",
+          "range": "40-49",
+          "points": 5
+        },
+        {
+          "grade": "F",
+          "range": "0-39",
+          "points": 0
+        }
+      ]
+    }
+  }
+}
