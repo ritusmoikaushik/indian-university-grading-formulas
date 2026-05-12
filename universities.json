@@ -1,7 +1,7 @@
 {
   "name": "Indian University Grading Formulas",
-  "version": "1.0.0",
-  "last_updated": "2026-04-26",
+  "version": "1.1.0",
+  "last_updated": "2026-05-12",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": {
@@ -17,14 +17,39 @@
       "name": "Visvesvaraya Technological University",
       "short": "VTU",
       "state": "Karnataka",
-      "formula": "Percentage = (CGPA - 0.75) × 10",
-      "formula_type": "linear",
+      "formula": "Percentage = CGPA × 10",
+      "formula_type": "multiply",
       "a": 10,
-      "b": 7.5,
+      "b": 0,
       "cgpa_scale": 10,
-      "source": "VTU Official Website (vtu.ac.in/en/cgpa-standard-formula/)",
-      "source_note": "Applies to 2015, 2017, 2018, 2021, 2022 schemes.",
+      "source": "VTU Official CGPA Standard Formula page (vtu.ac.in/en/cgpa-standard-formula/) plus VTU B.E./B.Tech Regulations 2022 (vtu.ac.in)",
+      "source_note": "Default formula here applies to VTU's 2021 and 2022 schemes (the current B.E./B.Tech regulations under which students admitted from 2021-22 onwards graduate). VTU's older 2015 / 2017 / 2018 schemes used Percentage = (CGPA − 0.75) × 10 — alumni on those schemes should subtract 0.75 from their CGPA before multiplying by 10. The classification thresholds below are for the 2021/2022 schemes; the 2018-scheme equivalents are 7.75 (FCD), 6.75 (FC), 5.75 (SC), 4.75 (Pass).",
+      "distinction_rule": "First Class with Distinction at VTU requires a CGPA of 7.00 or higher under the 2021/2022 scheme (equivalent to 70% via Percentage = CGPA × 10) AND every subject must be cleared on the first attempt — any backlog or supplementary clearance disqualifies the candidate from Distinction even after re-appearance success, per the VTU B.E./B.Tech Regulations 2022. First Class (without Distinction) needs CGPA 6.00 or higher; Second Class needs 5.00; Pass needs 4.00. Students on the older 2018 scheme should compare against the 7.75 / 6.75 / 5.75 / 4.75 thresholds because that scheme's formula subtracts 0.75 before multiplying.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 7.0,
+          "cls": "distinction",
+          "caveat": "Requires all subjects cleared at first attempt (2021/2022 scheme)"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.0,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 5.0,
+          "cls": "second-class"
+        },
+        {
+          "name": "Pass",
+          "min_cgpa": 4.0,
+          "cls": "pass"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -79,7 +104,22 @@
       "cgpa_scale": 10,
       "source": "Anna University ACOE (acoe.annauniv.edu)",
       "source_note": "Applies to R2015, R2018, R2019, R2021 regulations. CGPA >= 8.5 without arrears = Distinction.",
+      "distinction_rule": "First Class with Distinction at Anna University requires a CGPA of 8.5 or higher AND zero arrears in any subject at first appearance, per the R2021 regulations (cac.annauniv.edu). A cleared arrear — even if you eventually passed the subject on a re-appearance — still disqualifies you. The 75% percentage-based threshold used by some other Indian universities does not apply here. First Class (without Distinction) needs a CGPA of 6.5 or higher.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 8.5,
+          "cls": "distinction",
+          "caveat": "Requires zero arrears at first appearance"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.5,
+          "cls": "first-class"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -127,9 +167,29 @@
       "a": 10,
       "b": 7.5,
       "cgpa_scale": 10,
-      "source": "AKTU Academic Ordinance (aktu.ac.in)",
-      "source_note": "Formerly UPTU/GBTU. Applies across B.Tech, B.Arch, B.Pharm, MBA, MCA.",
+      "source": "AKTU Academic Ordinance (aktu.ac.in); classification cutoffs cross-checked against the official conversion formula because AKTU's ordinance PDFs are image-scanned and not machine-readable",
+      "source_note": "Formerly UPTU/GBTU. Applies across B.Tech, B.Arch, B.Pharm, MBA, MCA. Classification thresholds map cleanly to the percentage tiers the AKTU formula encodes: CGPA 8.25 = 75% (Distinction), 6.75 = 60% (First Division), 5.00 is the floor below which the degree is not awarded.",
+      "distinction_rule": "First Division with Distinction at AKTU requires a CGPA of 8.25 or higher AND the student must have cleared every subject on the first attempt — any backlog or supplementary clearance disqualifies the candidate from Distinction even if the final CGPA crosses the threshold, per the AKTU B.Tech Ordinance. First Division (without Distinction) needs CGPA 6.75 or higher (equivalent to 60% under the official AKTU formula). Below 5.00 CGPA the degree is not awarded and the student must clear pending backlogs.",
+      "classifications": [
+        {
+          "name": "First Division with Distinction",
+          "min_cgpa": 8.25,
+          "cls": "distinction",
+          "caveat": "Requires all subjects cleared at first attempt"
+        },
+        {
+          "name": "First Division",
+          "min_cgpa": 6.75,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Division",
+          "min_cgpa": 5.0,
+          "cls": "second-class"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "A+",
@@ -177,9 +237,15 @@
       "a": 7.1,
       "b": -11,
       "cgpa_scale": 10,
-      "source": "Mumbai University Circular No. G4/of/2018 dated 04.09.2018",
-      "source_note": "Non-engineering general formula. Engineering may use different coefficients (7.4 × CGPA + 12 for CGPA >= 7). Verify with your department.",
+      "source": "Mumbai University Circular No. Exam/Com/97 of 2018 (dated 17.10.2018) — repealed 1 January 2026",
+      "source_note": "This formula is shown for historical reference: it applied to Mumbai University transcripts issued before 1 January 2026. The university repealed all formula-based conversion via Circular No. Exam/Result/803 of 2026 (dated 01.01.2026). New conversions are computed by the college from actual marks across Sem-I to Sem-VI; the university issues a conversion certificate only on request.",
+      "repealed": true,
+      "repealed_date": "2026-01-01",
+      "repealed_by_circular": "Exam/Result/803 of 2026 (dated 01.01.2026)",
+      "repealed_by_circular_url": "https://mu.ac.in/admin/upload/circular/27129CGPA_CGPI%20to%20Conversion%20Circular%20of%202026.pdf",
+      "new_method": "Conversion is now done by the college using actual marks (total marks obtained ÷ total maximum marks across all semesters × 100). The University issues a conversion certificate on student request.",
       "verified": true,
+      "verified_date": "2026-05-04",
       "grades": [
         {
           "grade": "O",
@@ -232,9 +298,34 @@
       "a": 10,
       "b": 7.5,
       "cgpa_scale": 10,
-      "source": "SPPU Circular No. 332/2020 (sppudocs.unipune.ac.in)",
-      "source_note": "Applies to FE 2019 pattern and later regulations.",
+      "source": "SPPU Circular No. 332/2020 (sppudocs.unipune.ac.in) and the SPPU CBCS Rules and Regulations on campus.unipune.ac.in; classification cutoffs cross-checked between SPPU's CBCS regulation summary and ristudypost.com because the live unipune.ac.in passing-standards page returned navigation only, not the threshold table",
+      "source_note": "Applies to FE 2019 pattern and later regulations. Classification CGPA cutoffs at 7.75 / 6.75 / 5.75 / 4.75 map cleanly to the conventional 70 / 60 / 50 / 40 percentage bands under SPPU's official (CGPA − 0.75) × 10 formula — same anchoring pattern as VTU's older 2018 scheme and AKTU.",
+      "distinction_rule": "First Class with Distinction at SPPU requires a final CGPA of 7.75 or higher (equivalent to 70% via Percentage = (CGPA − 0.75) × 10) AND the candidate must have zero backlogs in any course at the time the degree is awarded — per the SPPU CBCS Reforms regulation. A subject failed and later cleared still disqualifies the candidate from Distinction even if the final CGPA exceeds 7.75, because the regulation specifies 'no backlog in any course' as the gating condition. First Class (without Distinction) needs CGPA 6.75 or higher; Second Class needs 5.75; Pass class is 4.75–5.74. Below 4.75 the degree is not awarded and the student must clear pending failures.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 7.75,
+          "cls": "distinction",
+          "caveat": "Requires zero backlogs in any course at degree award"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.75,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 5.75,
+          "cls": "second-class"
+        },
+        {
+          "name": "Pass",
+          "min_cgpa": 4.75,
+          "cls": "pass"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -287,9 +378,34 @@
       "a": 10,
       "b": 5,
       "cgpa_scale": 10,
-      "source": "JNTUH B.Tech Academic Regulations R16/R18/R22, Clause 11.2",
-      "source_note": "Applies to R16, R18, R20, R22 regulations. Minimum grade point 5 (C grade) to pass.",
+      "source": "JNTUH B.Tech Academic Regulations R16/R18/R22, Award-of-Degree clause; classification cutoffs cross-checked against the R18 regulation excerpt and against JNTU-affiliated calculator sites because JNTUH's PDFs at jntuh.ac.in are image-scanned",
+      "source_note": "Applies to R16, R18, R20, R22 regulations. Minimum grade point 5 (C grade) to pass. Classification CGPA cutoffs map cleanly to the conventional 75 / 60 / 50 / 45 percentage bands under the official formula.",
+      "distinction_rule": "First Class with Distinction at JNTUH is unusually strict among Indian technical universities. Per the R18 and R22 regulations, the student must (a) finish with a CGPA of 8.00 or higher, (b) pass every subject in first appearance within the eight sequential semesters (i.e., no backlogs, no supplementary clearances), AND (c) have secured a CGPA of 8.00 or higher at the end of every single semester from First Year First Semester onwards. A drop below 8.00 in any one semester knocks the candidate out of Distinction even if the final CGPA recovers above 8.00. First Class (without Distinction) needs CGPA 6.50 or higher; Second Class needs 5.50; Pass class is 5.00–5.49. Below 5.00 the degree is not awarded; the student must clear the deficient credits within eight academic years from First Year start.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 8.0,
+          "cls": "distinction",
+          "caveat": "Requires first-appearance pass AND CGPA ≥ 8.00 maintained at end of every semester"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.5,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 5.5,
+          "cls": "second-class"
+        },
+        {
+          "name": "Pass",
+          "min_cgpa": 5.0,
+          "cls": "pass"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -337,9 +453,28 @@
       "a": 10,
       "b": 5,
       "cgpa_scale": 10,
-      "source": "GTU Circular GTU/Academic/2013/4903 dated 31-05-2013",
-      "source_note": "GTU uses SPI/CPI terminology instead of SGPA/CGPA. Same conversion applies.",
+      "source": "GTU Circular GTU/Academic/2013/4903 dated 31-05-2013 plus GTU Notification 1/2012 'Indicating CPI - CGPA Equivalent Class'; classification cutoffs cross-checked between collegedekho.com and getmyuni.com because the GTU PDF at gtu.ac.in/ImpCircular/ returned 403 to the fetcher",
+      "source_note": "GTU uses SPI/CPI terminology instead of SGPA/CGPA — Class is awarded on CPI (cumulative performance index) across all 8 semesters. Same Percentage = (CPI − 0.5) × 10 conversion applies. Pass mark per subject is 35 marks (DD grade = 4 grade points), unlike the AICTE-wide 40-mark norm.",
+      "distinction_rule": "First Class with Distinction at GTU requires a CPI of 7.50 or higher across all eight semesters (equivalent to 70% via the official Percentage = (CPI − 0.5) × 10 formula). Unlike Anna University, AKTU, or VTU, GTU's Notification 1/2012 does not condition Distinction on a first-appearance pass — a candidate who cleared backlogs in later semesters can still graduate with Distinction as long as the final CPI clears 7.50. First Class needs CPI 6.50; Second Class needs 5.50. GTU permits a maximum of 4 active backlogs at any time during the programme; beyond that the candidate is not allowed to continue. Per-subject pass mark is 35 (one of the lowest among Indian technical universities).",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 7.5,
+          "cls": "distinction"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.5,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 5.5,
+          "cls": "second-class"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "AA",
@@ -392,9 +527,28 @@
       "a": 10,
       "b": 0,
       "cgpa_scale": 10,
-      "source": "RGPV Academic Regulations (rgpv.ac.in)",
-      "source_note": "Minimum CGPA 5.0 required for degree award.",
+      "source": "RGPV B.Tech Ordinance on rgpv.ac.in and uitshivpuri.rgpv.ac.in/PDF/4c_Ordinance.pdf (both image-scanned); Distinction threshold cross-checked against getmyuni.com transcription of the RGPV ordinance",
+      "source_note": "Minimum CGPA 5.0 required for degree award (below 5.0 the certificate is not issued). Distinction threshold of 75% (CGPA 7.5) is explicitly stated in the ordinance; the First Division (60% / CGPA 6.0) and Second Division (50% / CGPA 5.0) bands are derived from the conventional Indian-university percentage anchoring since the RGPV ordinance PDF was not OCR-readable.",
+      "distinction_rule": "First Division with Distinction at RGPV requires a CGPA of 7.50 or higher (equivalent to 75% via the official Percentage = CGPA × 10 formula), per the RGPV B.Tech Ordinance. The ordinance does not condition Distinction on a first-appearance pass — RGPV's promotion rule allows up to five subject backlogs per year and three subjects of supplementary clearance, so a candidate who cleared backlogs in supplementary attempts can still earn Distinction as long as the final CGPA reaches 7.50. First Division (without Distinction) needs CGPA 6.00 or higher (60%); Second Division needs CGPA 5.00 (50%). Below 5.00 CGPA the degree is not awarded — the regulation places the awards-cutoff at the same threshold as the minimum-pass aggregate.",
+      "classifications": [
+        {
+          "name": "First Division with Distinction",
+          "min_cgpa": 7.5,
+          "cls": "distinction"
+        },
+        {
+          "name": "First Division",
+          "min_cgpa": 6.0,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Division",
+          "min_cgpa": 5.0,
+          "cls": "second-class"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -442,9 +596,33 @@
       "a": 9.5,
       "b": 0,
       "cgpa_scale": 10,
-      "source": "Delhi University Letter No. E.C. 20-21.07.2019 dated 18.10.2019",
-      "source_note": "CBCS pattern. CGPA 10.0 = 95%, not 100%.",
+      "source": "Delhi University Letter No. E.C. 20-21.07.2019 dated 18.10.2019; classification cutoffs cross-checked against collegedekho.com and scholaro.com transcriptions of the DU CBCS resolution because the exam.du.ac.in PDF was image-scanned",
+      "source_note": "CBCS pattern (formula and cutoffs here apply to students admitted before the NEP/UGCF rollout in 2022-23). CGPA 10.0 = 95%, not 100%. NEP/UGCF batch (admitted 2022-23 onwards) switched to Percentage = CGPA × 10 with the same 75 / 60 / 50 / 40 percentage bands — at NEP cutoffs of CGPA 7.50 (Distinction), 6.00 (First), 5.00 (Second), 4.00 (Pass). DU classifications themselves anchor at percentage, not CGPA; the CGPA values below are the CBCS-formula equivalents.",
+      "distinction_rule": "Delhi University awards degree classifications by percentage, not directly by CGPA. Under the CBCS formula (Percentage = CGPA × 9.5) the cutoffs work out to: First Division with Distinction at 75% (CGPA 7.895 or higher), First Division at 60% (CGPA 6.316), Second Division at 50% (CGPA 5.264), and Pass at 40% (CGPA 4.211). DU's resolution does not condition Distinction on a first-appearance pass — the classification depends only on the final aggregate percentage. NEP/UGCF batch students (admitted 2022-23 onwards) use Percentage = CGPA × 10 and so hit the same percentage bands at the rounder CGPA values 7.50 / 6.00 / 5.00 / 4.00. Honours courses (B.A. (Hons.), B.Sc. (Hons.)) and Pass courses use the same classification bands.",
+      "classifications": [
+        {
+          "name": "First Division with Distinction",
+          "min_cgpa": 7.895,
+          "cls": "distinction"
+        },
+        {
+          "name": "First Division",
+          "min_cgpa": 6.316,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Division",
+          "min_cgpa": 5.264,
+          "cls": "second-class"
+        },
+        {
+          "name": "Pass",
+          "min_cgpa": 4.211,
+          "cls": "pass"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -497,9 +675,29 @@
       "a": 10,
       "b": 0,
       "cgpa_scale": 10,
-      "source": "Calcutta University CBCS Regulations 2015",
-      "source_note": "CGPA calculated to 3 decimal places.",
+      "source": "Calcutta University CBCS Regulations 2015 (UG B.A./B.Sc./B.Com Honours and General) on caluniv.ac.in; First Class and Second Class cutoffs confirmed from the regulations text via web search excerpts. Distinction threshold uses the conventional 75% (CGPA 7.5) anchor — CU's regulation does not call out a 'First Class with Distinction' tier separately.",
+      "source_note": "CGPA calculated to 3 decimal places. Calcutta University's CBCS regulation has an unusually wide Second Class band: CGPA 4.000–5.999 (40–59.9%), which covers what most other Indian universities split into Second Class (50+) and Pass (40+). The Honours degree minimum is CGPA 4.000. Distinction is shown here at the conventional 75% threshold for consistency with sibling universities — CU's own regulation text uses 'First Class' and 'Second Class' only.",
+      "distinction_rule": "Calcutta University CBCS divides degree classifications into two named tiers: First Class (CGPA 6.000 or higher, equivalent to 60% via the official Percentage = CGPA × 10 formula) and Second Class (CGPA 4.000–5.999, i.e., 40–59.9%). The regulation does not formally name a 'First Class with Distinction' tier; the 7.50 CGPA / 75% Distinction band shown on this calculator follows the conventional Indian higher-education anchor so candidates can compare to other universities' transcripts. CU does not condition any classification on a first-appearance pass. The Honours degree requires a minimum CGPA of 4.000 across all six semesters of the three-year programme.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 7.5,
+          "cls": "distinction",
+          "caveat": "Conventional 75% anchor — CU's own regulation does not formally name this tier"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.0,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 4.0,
+          "cls": "second-class"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -547,9 +745,28 @@
       "a": 10,
       "b": 0,
       "cgpa_scale": 10,
-      "source": "Amity University Letter No. AUE/COE/UG/2023-24/015 dated 12.07.2023",
-      "source_note": "Confirmed by Controller of Examinations.",
+      "source": "Amity University Letter No. AUE/COE/UG/2023-24/015 dated 12.07.2023; classification cutoffs cross-checked against Amity Mumbai and Amity Haryana published examination regulations (amity.edu PDFs returned SSL handshake errors to the fetcher so the cutoffs came via web search transcription of the same documents)",
+      "source_note": "Confirmed by Controller of Examinations. Amity sets one of the strictest classification bars among Indian universities: Distinction at CGPA 8.5 (= 85%), First Class at 6.5 (= 65%), Second Class at 6.0 (= 60%). The minimum CGPA for the degree to be awarded is therefore higher than at most public universities — below CGPA 6.0 the candidate is not classified.",
+      "distinction_rule": "First Class with Distinction at Amity University requires a final CGPA of 8.50 or higher (equivalent to 85% via the official Percentage = CGPA × 10 formula) — Amity's Distinction bar is one full percentage band stricter than the conventional Indian 75% threshold and ten points higher than Anna University's. First Class needs a CGPA of 6.50 or higher (65%); Second Class is the 6.00–6.49 band. Below CGPA 6.00 the degree is not awarded under the standard regulation — Amity's classification floor sits where many public universities place their Second Class. The regulation does not condition any classification on a first-appearance pass, but the high CGPA floor effectively forces students to clear most courses on schedule to graduate.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 8.5,
+          "cls": "distinction"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.5,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 6.0,
+          "cls": "second-class"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -602,9 +819,29 @@
       "a": 10,
       "b": 0,
       "cgpa_scale": 10,
-      "source": "SRMIST Academic Regulations 2021, Clause R 8.7",
-      "source_note": "Applies to all SRM campuses.",
+      "source": "SRMIST Academic Regulations 2021, Clause R 8.7 (Classification of the Award of Degree); cutoffs cross-checked against the SRMIST regulations PDF on webstor.srmist.edu.in which was image-scanned and not OCR-readable",
+      "source_note": "Applies to all SRM campuses. SRMIST's Distinction threshold (CGPA 8.0 = 80%) is one full percentage band stricter than the conventional Indian 75% Distinction bar — typical for higher-end private deemed universities. The regulation does not call out a separate 'Pass' tier; Second Class covers every student who completes the programme but falls below First Class.",
+      "distinction_rule": "First Class with Distinction at SRMIST requires (a) a CGPA of 8.00 or higher (equivalent to 80% via the official Percentage = CGPA × 10 formula) AND (b) the student must have passed every course on the first appearance — per Clause R 8.7 of the SRMIST Academic Regulations 2021. Any backlog cleared in a re-appearance or supplementary attempt disqualifies the candidate from Distinction even if the final CGPA crosses 8.00. First Class needs a CGPA of 6.50 or higher (65%); Second Class covers everyone else who completes the programme. Note that SRMIST's bar for Distinction is half a percentage band higher than the conventional Indian 75% Distinction threshold, which matters when comparing to neighbouring Anna University or VIT transcripts.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 8.0,
+          "cls": "distinction",
+          "caveat": "Requires all courses cleared at first appearance"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.5,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 5.0,
+          "cls": "second-class"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
@@ -655,6 +892,7 @@
       "source": "VIT Official Document (vit.ac.in/files/CGPA-Conversion.pdf)",
       "source_note": "Applies to all VIT campuses (Vellore, Chennai, Bhopal, Amaravati).",
       "verified": true,
+      "verified_date": "2026-04-10",
       "grades": [
         {
           "grade": "S",
@@ -705,6 +943,7 @@
       "source": "CBSE Circular No. 24/2010",
       "source_note": "Applicable for Class 10 results only. CBSE discontinued CGPA for Class 10 from 2017 but older results still use this. Class 12 does NOT use CGPA.",
       "verified": true,
+      "verified_date": "2026-04-10",
       "grades": [
         {
           "grade": "A1",
@@ -757,9 +996,34 @@
       "a": 10,
       "b": 7.5,
       "cgpa_scale": 10,
-      "source": "MAKAUT Letter No. COE/MAKAUT,WB/2021-22/0357 dated 02.12.2021",
-      "source_note": "Formerly WBUT. Note: 'E' grade = Excellent (9 points), not fail.",
+      "source": "MAKAUT Letter No. COE/MAKAUT,WB/2021-22/0357 dated 02.12.2021; classification thresholds cross-checked against the WBUT First Rules and Regulations and current third-party transcriptions because MAKAUT's PDFs at makautwb.ac.in are image-scanned",
+      "source_note": "Formerly WBUT. Note: 'E' grade = Excellent (9 points), not fail. MAKAUT's classification thresholds are anchored at round-number CGPAs (7.50 / 6.50 / 5.50) rather than the conventional 70 / 60 / 50 % bands, so the percentage equivalents come out at 67.5 / 57.5 / 47.5 — that is the actual rule, not an off-by-half misprint.",
+      "distinction_rule": "First Class with Distinction at MAKAUT requires a CGPA of 7.50 or higher AND the candidate must have zero backlogs throughout the entire degree programme — per the WBUT/MAKAUT regulations, even a backlog that the student eventually clears in a later semester disqualifies them from Distinction, regardless of the final CGPA. The cleared subject still counts toward the CGPA, but the classification on the certificate is downgraded to First Class. First Class (without Distinction) needs CGPA 6.50 or higher; Second Class needs 5.50; below 5.50 down to the 4.75 minimum-pass floor the degree is awarded with a Pass classification.",
+      "classifications": [
+        {
+          "name": "First Class with Distinction",
+          "min_cgpa": 7.5,
+          "cls": "distinction",
+          "caveat": "Requires zero backlogs throughout the degree (a cleared backlog still disqualifies)"
+        },
+        {
+          "name": "First Class",
+          "min_cgpa": 6.5,
+          "cls": "first-class"
+        },
+        {
+          "name": "Second Class",
+          "min_cgpa": 5.5,
+          "cls": "second-class"
+        },
+        {
+          "name": "Pass",
+          "min_cgpa": 4.75,
+          "cls": "pass"
+        }
+      ],
       "verified": true,
+      "verified_date": "2026-05-12",
       "grades": [
         {
           "grade": "O",
